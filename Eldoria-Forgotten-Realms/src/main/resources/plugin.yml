@@ -1,0 +1,20 @@
+name: EldoriaForgottenRealms
+version: 0.1.0-preview
+main: it.eldoria.forgottenrealms.EldoriaPlugin
+api-version: '26.2'
+author: Eldoria Team
+description: Dark fantasy exploration, custom biomes, ruins, bosses and atmosphere.
+website: https://example.invalid/eldoria
+depend: [Wyck]
+commands:
+  eldoria:
+    description: Eldoria administration and exploration commands.
+    usage: /eldoria <help|biomes|locate|boss|reload>
+    aliases: [eld]
+permissions:
+  eldoria.admin:
+    description: Access Eldoria administration commands.
+    default: op
+  eldoria.boss:
+    description: Summon Eldoria bosses.
+    default: op
