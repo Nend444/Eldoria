@@ -1,0 +1,20 @@
+name: Build JAR
+on: [workflow_dispatch, push]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: Eldoria-Forgotten-Realms
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+      - uses: gradle/actions/setup-gradle@v4
+      - run: gradle build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: plugin-jar
+          path: Eldoria-Forgotten-Realms/build/libs/*.jar
