@@ -8,7 +8,7 @@ import org.bukkit.entity.*;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.inventory.meta.ItemMeta;
 import org.bukkit.persistence.PersistentDataType;
-
+import org.bukkit.event.entity.EntityDeathEvent;
 import java.util.List;
 
 public final class BossService {
